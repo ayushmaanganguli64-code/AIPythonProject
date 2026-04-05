@@ -1,0 +1,17 @@
+
+# AI Assistance Notes:
+
+# 1. Data Loading:
+#    AI tools like ChatGPT can help generate code to load and clean datasets using pandas.
+
+# 2. Data Summary:
+#    AI can suggest useful summary statistics and how to interpret them.
+
+# 3. Static Visualization:
+#    AI can recommend appropriate chart types (e.g., line plot for time series) and generate the code.
+
+# 4. Debugging:
+#    If there's an error (e.g., column not found), AI can help identify typos or suggest fixes.
+
+# 5. Interactive Visualization:
+#    AI can guide you on using libraries like plotly to make your charts interactive and more engaging.
